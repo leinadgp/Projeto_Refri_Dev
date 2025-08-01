@@ -72,7 +72,30 @@ right: 30px;
     }
 
 }
-
 .item.active img.fruit,.title{
     animation: toActive 2.2s ease-in-out;
+}
+
+@media (max-width: 800px) {
+    #prev, #next{
+        width: 28px;
+        height: 28px;
+    }
+    #prev{
+        left: 5px;
+    }
+    #next{
+        right: 5px;
+    }
+.item .refri{
+    width: 300px;
+}
+.title{
+    font-size:  4rem;
+    
+}
+.item .fruit{
+    width: 100%;
+    top:30%;
+    }
 }
